@@ -11,7 +11,7 @@ TVB has various backend services to execute these operations locally or remotely
 
 For a scientist, it is necessary to write datatypes to represent data, adapters to import or create data, analyze it, visualize it and possibly export it. 
 
-## Tech notes (from conversations with Lia)
+## Tech notes
 
 - nibabel and cff importers are good source to read on how to create adapters importing data
 - in order to use the database, it's first necessary to `from tvb.core.traits import db_events` and call `db_events.attach_db_events()`, which will initialize the SA engine  (presumably according to configuration)
