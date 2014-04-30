@@ -32,4 +32,5 @@ For a scientist, it is necessary to write datatypes to represent data, adapters 
 - persisting data to DB which depends on another data that you are going to create first and persist first, you need a sleight of hand: `self._capture_operation_results([first_obj], uid="my first obj")`, then you can retrieve this entity with `dao.get_last_data_with_uid(uid="my first obj", ClassOfObj)` (though this seems ambiguous? why can't just use object I already have?)
 - to set up longer workflows composed of multiple adapters with dependencies, it may be interesting to create a console service 
 - to create a new backend executor, e.g. over SSH, look at those already implemented in [tvb.core.services.backend_client](https://github.com/the-virtual-brain/tvb-framework/blob/trunk/tvb/core/services/backend_client.py) This could be useful to reuse IPython's parallel services
+- adapters are algorithms, organized into groups, specific to modules, classified into algorithm categories. operations and operation groups track the use of the algorithm with extra metadata
 
